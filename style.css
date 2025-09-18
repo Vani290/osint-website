@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f3f4f6;
+  color: #1a1a1a;
+}
+
+header {
+  background-color: #1a1a40;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.search-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+#searchForm {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+#personName {
+  flex: 1;
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+#resultSection p {
+  margin: 5px 0;
+}
+
+
+button {
+  background: #1a1a40;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #333366;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.progress-bar {
+  margin-top: 10px;
+  width: 100%;
+  height: 12px;
+  background-color: #ddd;
+  border-radius: 6px;
+}
+
+#riskBar {
+  height: 100%;
+  background-color: #e63946;
+  width: 0%;
+  border-radius: 6px;
+  transition: width 0.6s ease;
+}
+
+#graphsSection {
+  display: grid;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #1a1a40;
+  color: white;
+  margin-top: 40px;
+}

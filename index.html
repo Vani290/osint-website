@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OSINT Intelligence Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- vis.js -->
+  <script src="https://unpkg.com/vis-network@9.1.2/dist/vis-network.min.js"></script>
+  <link href="https://unpkg.com/vis-network@9.1.2/dist/vis-network.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <header>
+    <h1>🕵️ AI-Based OSINT Dashboard</h1>
+    <p>Enter a name to analyze risk & social presence</p>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <form id="searchForm">
+        <input type="text" id="personName" placeholder="Search person..." required>
+        <button type="submit">Analyze</button>
+      </form>
+    </section>
+
+    <section id="resultSection" class="card" style="display:none;">
+      <h2>Results for <span id="searchedName"></span></h2>
+      <p><strong>LinkedIn:</strong> <a id="linkedinLink" href="#" target="_blank">View</a></p>
+      <p><strong>Instagram:</strong> <a id="instaLink" href="#" target="_blank">View</a></p>
+      <p><strong>Twitter:</strong> <a id="twitterLink" href="#" target="_blank">View</a></p>
+
+      <p><strong>Risk Score:</strong> <span id="riskScore"></span> / 100</p>
+      <p><strong>Email Used:</strong> <span id="emailGuess"></span></p>
+<p><strong>Email Reputation:</strong> <span id="emailRep"></span></p>
+<p><strong>Leaked in Data Breaches:</strong> <span id="leakedStatus"></span></p>
+
+      <div class="progress-bar"><div id="riskBar"></div></div>
+    </section>
+
+    <section id="graphsSection" style="display:none;">
+      <div class="card">
+        <h2>🔗 Social Graph</h2>
+        <div id="networkGraph" style="height: 400px;"></div>
+      </div>
+
+      <div class="card">
+        <h2>🕰️ Activity Timeline</h2>
+        <canvas id="timelineChart"></canvas>
+      </div>
+      <div class="card">
+  <h2>📊 Risk Analysis Comparison</h2>
+  <canvas id="riskGraphChart"></canvas>
+</div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 OSINT Project • Built with 🧠 and 💻</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
+
